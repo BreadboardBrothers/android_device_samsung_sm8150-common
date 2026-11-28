@@ -1,8 +1,10 @@
 # Device tree for Samsung Qualcomm SM8150 devices (sm8150-common)
 
 Common LineageOS 24.0 device configuration for Samsung devices based on the
-Qualcomm SM8150 (Snapdragon 855, "msmnile") platform. Its first user is the
-Galaxy Tab S6 LTE (SM-T865, `gts6l`), see `android_device_samsung_gts6l`.
+Qualcomm SM8150 (Snapdragon 855, "msmnile") platform. Its users are the
+Galaxy Tab S6 LTE (SM-T865, `gts6l`) and the Wi-Fi model (SM-T860,
+`gts6lwifi`). See `android_device_samsung_gts6l` and
+`android_device_samsung_gts6lwifi`.
 
 | Basic                   | Spec Sheet                                    |
 |------------------------:|:----------------------------------------------|

@@ -236,43 +236,17 @@ vendor/lib64/libqsocket.so
 # QMI (QRTR name service)
 vendor/bin/qrtr-ns
 
-# RIL
-vendor/bin/hw/rild
-vendor/bin/irsc_util
-vendor/etc/data/dsi_config.xml
-vendor/etc/data/netmgr_config.xml
-vendor/etc/init/init.vendor.rilchip.rc
-vendor/etc/init/init.vendor.rilcommon.rc
-vendor/etc/plmn_delta.bin
-vendor/etc/plmn_delta_attaio.bin
-vendor/etc/plmn_delta_hktw.bin
-vendor/etc/plmn_delta_usagsm.bin
-vendor/etc/plmn_se13.bin
-vendor/etc/sec_config_oem
+# QMI / feature libraries. Also linked on the Wi-Fi tablet (no modem),
+# so they stay in the common list. Radio-only files are in
+# device/samsung/gts6l/proprietary-files.txt.
 vendor/lib64/libconfigdb.so
-vendor/lib64/libdsi_netctrl.so
-vendor/lib64/libdsutils.so
-vendor/lib64/libengmode_client.so
 vendor/lib64/libfloatingfeature.so
-vendor/lib64/libidl.so
-vendor/lib64/libnetmgr.so
-vendor/lib64/libqdi.so
 vendor/lib64/libqmi.so
-vendor/lib64/libqmi_client_helper.so
-vendor/lib64/libqmi_client_qmux.so
-vendor/lib64/libqmiextservices.so
-vendor/lib64/libqmiservices-sem-ext.so
 vendor/lib64/libqmiservices.so
-vendor/lib64/libril_sem.so
-vendor/lib64/libsec-ril.so
 vendor/lib64/libsecnativefeature.so
-vendor/lib64/libsecril-client.so
 vendor/lib64/libtime_genoff.so
 vendor/lib64/libvkmanager_vendor.so
 vendor/lib64/libxml.so
-vendor/lib64/vendor.samsung.hardware.radio.bridge@2.0.so
-vendor/lib64/vendor.samsung.hardware.radio.bridge@2.1.so
-vendor/lib64/vendor.samsung.hardware.radio.channel@2.0.so
 
 # Sensors
 vendor/bin/factory.ssc
@@ -386,8 +360,8 @@ vendor/lib/libqmi_encdec.so
 vendor/lib/libsecnativefeature.so
 vendor/lib/libsnsapi.so
 
-# Configuration read by path (libfloatingfeature, libsec-ril, libdrmfs)
+# Configuration read by path. floating_feature is used on both devices.
+# gpfspath is the GNSS config (the Wi-Fi tablet still has GPS).
+# mtu-conf and pdpcnt-conf moved to the gts6l list with the RIL blobs.
 vendor/etc/floating_feature.xml
 vendor/etc/gpfspath_oem_config.xml
-vendor/etc/mtu-conf.xml
-vendor/etc/pdpcnt-conf.xml
