@@ -238,11 +238,14 @@ vendor/bin/qrtr-ns
 
 # QMI / feature libraries. Also linked on the Wi-Fi tablet (no modem),
 # so they stay in the common list. libqmiservices needs libidl.
+# libqmi needs libqmi_client_qmux and libdsutils.
 # Radio-only files are in device/samsung/gts6l/proprietary-files.txt.
 vendor/lib64/libconfigdb.so
+vendor/lib64/libdsutils.so
 vendor/lib64/libfloatingfeature.so
 vendor/lib64/libidl.so
 vendor/lib64/libqmi.so
+vendor/lib64/libqmi_client_qmux.so
 vendor/lib64/libqmiservices.so
 vendor/lib64/libsecnativefeature.so
 vendor/lib64/libtime_genoff.so
